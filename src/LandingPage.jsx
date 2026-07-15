@@ -216,7 +216,7 @@ function LandingPage() {
               <div className="rounded-full bg-[#0d0d0d] p-2 text-[#CAFF33]"><MapPin className="w-4 h-4"/></div>
               <span>Somewhere in the World</span>
             </div>
-          </div>
+          </div>j
 
           <div className="mt-8 rounded-full bg-[#0d0d0d] p-6 flex items-center justify-between">
             <div className="flex items-center gap-4">
